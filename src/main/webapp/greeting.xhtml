@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml"
+      xmlns:h="jakarta.faces.html"
+      xmlns:f="jakarta.faces.core">
+<h:head>
+    <title>Jakarta EE Greeting</title>
+</h:head>
+<h:body>
+    <h:form>
+
+            Name: <h:inputText value="#{helloBean.name}"/> <br/> <h:commandButton actionListener="#{helloBean.doGreeting}" value="Greeting">
+
+            <f:ajax execute="@form" render="resultadoSaludo" />
+
+        </h:commandButton> <br/> <h:outputText id="resultadoSaludo" value="#{helloBean.greeting}" />
+
+    </h:form>
+</h:body>
+</html>
