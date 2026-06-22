@@ -1,4 +1,4 @@
-package com.aris.proyecto;
+package com.freddy.proyecto;
 
 import jakarta.interceptor.AroundInvoke;
 import jakarta.interceptor.Interceptor;

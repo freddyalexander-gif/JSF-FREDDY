@@ -1,4 +1,4 @@
-package com.aris.proyecto;
+package com.freddy.proyecto;
 
 import jakarta.enterprise.context.RequestScoped;
 import jakarta.inject.Inject;
