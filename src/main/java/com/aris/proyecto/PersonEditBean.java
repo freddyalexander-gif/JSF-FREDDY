@@ -1,4 +1,4 @@
-package com.matias.proyecto;
+package com.aris.proyecto;
 
 import jakarta.enterprise.context.RequestScoped;
 import jakarta.inject.Named;

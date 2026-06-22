@@ -1,4 +1,4 @@
-package com.matias.proyecto;
+package com.aris.proyecto;
 
 import jakarta.inject.Inject;
 import jakarta.ws.rs.*;

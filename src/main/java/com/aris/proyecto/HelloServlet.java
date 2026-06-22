@@ -1,4 +1,4 @@
-package com.matias.proyecto;
+package com.aris.proyecto;
 
 import jakarta.servlet.ServletException;
 import jakarta.servlet.annotation.WebServlet;

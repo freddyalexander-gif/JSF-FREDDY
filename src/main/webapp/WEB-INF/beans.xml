@@ -5,7 +5,7 @@
        bean-discovery-mode="annotated">
 
     <interceptors>
-        <class>com.matias.proyecto.TimedInterceptor</class>
+        <class>com.aris.proyecto.TimedInterceptor</class>
     </interceptors>
 
 </beans>
